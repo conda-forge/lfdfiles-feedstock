@@ -1,6 +1,6 @@
 {% set name = "lfdfiles" %}
-{% set version = "2026.10.15" %}
-{% set sha256 = "c1c93b2847346c430f4df142c1e1ef27e610184001ce2334cf362cbbcc033162" %}
+{% set version = "2027.1.1" %}
+{% set sha256 = "bf9449d695011d75862d306f81db0573a63769d582d8a641548cea8d1c09d64e" %}
 {% set python_min = "3.12" %}
 
 package:
